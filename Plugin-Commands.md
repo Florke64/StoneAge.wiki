@@ -40,7 +40,7 @@ Permission: `stoneage.drop`
 
 Displays guide for using stone machines.
 
-# Admin Commands
+## Admin Commands
 
 ### /dropmultiplier
 
